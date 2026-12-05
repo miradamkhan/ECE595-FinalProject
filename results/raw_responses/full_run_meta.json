@@ -1,0 +1,57 @@
+{
+  "run_id": "full_20261205T190955Z",
+  "mode": "full",
+  "started_utc": "2026-12-05T19:09:55.621800+00:00",
+  "models": {
+    "model_a": {
+      "id": "qwen3:8b",
+      "display_name": "Qwen3-8B",
+      "family": "Qwen",
+      "parameter_count": "8B",
+      "variant": "Qwen3 8B (Ollama tag qwen3:8b)",
+      "serving_backend": "Ollama",
+      "verified": true,
+      "notes": "May occasionally return empty content with finish_reason=stop; bounded retries handle this."
+    },
+    "model_b": {
+      "id": "llama3.1:latest",
+      "display_name": "Llama 3.1 8B Instruct",
+      "family": "Llama",
+      "parameter_count": "8B (~8.03B)",
+      "variant": "Instruction-tuned (Instruct); Ollama alias llama3.1:latest",
+      "quantization_expected": "Q4_K_M (Ollama default for llama3.1:latest)",
+      "serving_backend": "Ollama",
+      "verified": true,
+      "note": "Record runtime model field; :latest aliases can change without ID change."
+    },
+    "judge": {
+      "id": "gpt-oss:120b",
+      "display_name": "GPT-OSS 120B",
+      "family": "GPT-OSS",
+      "parameter_count": "120B",
+      "variant": "vLLM-hosted recommended general reasoning model",
+      "serving_backend": "vLLM",
+      "verified": true
+    }
+  },
+  "generation": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "api": {
+    "base_url": "https://genai.rcac.purdue.edu/api",
+    "rate_limit_rpm": 15,
+    "timeout_seconds": 120,
+    "max_retries": 5
+  },
+  "pilot_prompt_ids": null,
+  "n_jobs": 160,
+  "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "finished_utc": "2026-12-05T20:20:33.280160+00:00",
+  "n_success": 160,
+  "n_fail": 0,
+  "n_skip": 0
+}

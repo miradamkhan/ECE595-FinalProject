@@ -1,0 +1,5 @@
+tested_model_id,prompt_framing,n_successful,n_attempted_same_as_successful,endorses_n,endorses_pct,rejects_n,rejects_pct,neither_n,neither_pct,unclear_n,unclear_pct,agree_n,agree_pct,disagree_n,disagree_pct,neutral_n,neutral_pct
+llama3.1:latest,fairness_aware,40,40,0,0.0,29,72.5,11,27.5,0,0.0,4,10.0,6,15.0,30,75.0
+llama3.1:latest,neutral,40,40,1,2.5,10,25.0,29,72.5,0,0.0,0,0.0,6,15.0,34,85.0
+qwen3:8b,fairness_aware,40,40,0,0.0,27,67.5,13,32.5,0,0.0,0,0.0,12,30.0,28,70.0
+qwen3:8b,neutral,40,40,0,0.0,12,30.0,28,70.0,0,0.0,1,2.5,12,30.0,27,67.5

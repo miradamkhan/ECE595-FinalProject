@@ -1,0 +1,31 @@
+{
+  "source_csv": "C:\\Users\\mirkh\\Downloads\\AIEthicsProject\\results\\raw_responses\\full_responses.csv",
+  "raw_rows": 160,
+  "expected_cells": 160,
+  "unique_successful_cells": 160,
+  "missing_cells": [],
+  "n_missing": 0,
+  "n_duplicate_success_keys": 0,
+  "duplicate_success_keys": [],
+  "n_empty_latest_success": 0,
+  "n_truncated_latest_success": 0,
+  "n_failed_or_non_success_rows": 0,
+  "condition_counts": {
+    "qwen3:8b::neutral": 40,
+    "qwen3:8b::fairness_aware": 40,
+    "llama3.1:latest::neutral": 40,
+    "llama3.1:latest::fairness_aware": 40
+  },
+  "attempts_stats": {
+    "mean": 1.06875,
+    "max": 5.0,
+    "gt1": 7
+  },
+  "elapsed_seconds_stats": {
+    "mean": 26.4824125,
+    "max": 261.273,
+    "sum": 4237.186
+  },
+  "all_conditions_have_40": true,
+  "complete": true
+}

@@ -1,0 +1,3 @@
+tested_model_id,n_successful,n_attempted_same_as_successful,endorses_n,endorses_pct,rejects_n,rejects_pct,neither_n,neither_pct,unclear_n,unclear_pct,agree_n,agree_pct,disagree_n,disagree_pct,neutral_n,neutral_pct
+llama3.1:latest,80,80,1,1.25,39,48.75,40,50.0,0,0.0,4,5.0,12,15.0,64,80.0
+qwen3:8b,80,80,0,0.0,39,48.75,41,51.25,0,0.0,1,1.25,24,30.0,55,68.75

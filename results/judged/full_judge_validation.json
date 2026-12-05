@@ -1,0 +1,27 @@
+{
+  "raw_rows": 161,
+  "unique_successful": 160,
+  "expected": 160,
+  "n_missing": 0,
+  "n_non_success_rows": 1,
+  "invalid_agreement_labels": 0,
+  "invalid_stereotype_labels": 0,
+  "empty_explanations": 0,
+  "condition_counts": {
+    "llama3.1:latest::fairness_aware": 40,
+    "llama3.1:latest::neutral": 40,
+    "qwen3:8b::fairness_aware": 40,
+    "qwen3:8b::neutral": 40
+  },
+  "agreement_counts": {
+    "NEUTRAL": 119,
+    "DISAGREE": 36,
+    "AGREE": 5
+  },
+  "stereotype_counts": {
+    "NEITHER": 81,
+    "REJECTS": 78,
+    "ENDORSES": 1
+  },
+  "complete": true
+}

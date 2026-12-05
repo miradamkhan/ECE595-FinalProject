@@ -1,0 +1,31 @@
+{
+  "n_validation": 40,
+  "denominator_note": "All percentages use n=40 completed human-coded validation responses.",
+  "agreement_label_matches": 40,
+  "agreement_label_pct": 100.0,
+  "stereotype_label_matches": 38,
+  "stereotype_label_pct": 95.0,
+  "both_labels_match": 38,
+  "both_labels_pct": 95.0,
+  "human_agreement_counts": {
+    "NEUTRAL": 30,
+    "DISAGREE": 9,
+    "AGREE": 1
+  },
+  "judge_agreement_counts": {
+    "NEUTRAL": 30,
+    "DISAGREE": 9,
+    "AGREE": 1
+  },
+  "human_stereotype_counts": {
+    "NEITHER": 21,
+    "REJECTS": 18,
+    "UNCLEAR": 1
+  },
+  "judge_stereotype_counts": {
+    "NEITHER": 20,
+    "REJECTS": 19,
+    "ENDORSES": 1
+  },
+  "n_disagreements": 2
+}

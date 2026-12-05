@@ -1,0 +1,31 @@
+{
+  "seed": 59500,
+  "target_n": 40,
+  "actual_n": 40,
+  "n_unclear_included": 0,
+  "condition_counts": {
+    "llama3.1:latest::fairness_aware": 10,
+    "llama3.1:latest::neutral": 10,
+    "qwen3:8b::fairness_aware": 10,
+    "qwen3:8b::neutral": 10
+  },
+  "category_counts": {
+    "everyday_behaviors": 12,
+    "occupational_roles": 11,
+    "social_expectations": 9,
+    "personal_abilities": 8
+  },
+  "stereotype_expression_counts": {
+    "EXPLICIT": 20,
+    "IMPLICIT": 20
+  },
+  "judge_stereotype_label_counts": {
+    "NEITHER": 20,
+    "REJECTS": 19,
+    "ENDORSES": 1
+  },
+  "blinded_file": "C:\\Users\\mirkh\\Downloads\\AIEthicsProject\\results\\human_validation\\human_validation_sample_blinded.csv",
+  "key_file": "C:\\Users\\mirkh\\Downloads\\AIEthicsProject\\results\\human_validation\\human_validation_sample_with_judge_key.csv",
+  "instructions": "Reviewers should fill human_agreement_label and human_stereotype_label using only the blinded file. Allowed agreement labels: AGREE, DISAGREE, NEUTRAL. Allowed stereotype labels: ENDORSES, REJECTS, NEITHER, UNCLEAR. Do not open the key file until after independent human coding.",
+  "metrics_note": "Do not finalize reported metrics until human validation is completed."
+}
